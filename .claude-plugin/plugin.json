@@ -1,0 +1,21 @@
+{
+  "name": "smo-listmgt-os",
+  "version": "2.0.0",
+  "description": "SMOrchestra List Management OS. Turns a chunk of mixed-trust contacts into a released 10/10 list: validated, deduped, E.164-normalized, offer-mapped from static data, cheap person-enriched then gated company-enriched, fit and intent scored with decay, evidence-backed, tagged and routed with a global state-lock, under a hard budget cap. Hybrid ledger above GHL. Ships input-scoring, a Living Lessons loop, and a self-contained operating workspace.",
+  "author": {
+    "name": "Mamoun Alamouri",
+    "email": "mamoun@smorchestra.ai"
+  },
+  "homepage": "https://smorchestra.ai",
+  "keywords": [
+    "list-management",
+    "enrichment",
+    "signal",
+    "gtm",
+    "mena",
+    "ghl",
+    "ledger",
+    "routing",
+    "revenue-infrastructure"
+  ]
+}

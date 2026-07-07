@@ -1,0 +1,7 @@
+evidence_packet:
+  claim:            # the field or signal asserted
+  source:           # URL / connector event id / LinkedHelper record / operator input
+  method:           # Exa search | Firecrawl extract | Playwright snapshot | CRM webhook | LinkedHelper enrich
+  confidence:       # 1st-party | verified-3rd-party | inferred | noisy
+  timestamp:        # ISO 8601
+  next_extraction:  # what would raise confidence if inferred/noisy

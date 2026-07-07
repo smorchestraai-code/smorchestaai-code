@@ -1,0 +1,19 @@
+{
+  "name": "smorchestaai-code",
+  "owner": {
+    "name": "Mamoun Alamouri",
+    "email": "mamoun@smorchestra.ai"
+  },
+  "plugins": [
+    {
+      "name": "smo-listmgt-os",
+      "source": "./",
+      "version": "2.0.0",
+      "category": "revenue-infrastructure",
+      "description": "SMOrchestra List Management OS (list-engine vertical). Cleans, scores, and routes a list to a 10/10 standard."
+    }
+  ],
+  "metadata": {
+    "description": "SMOrchestra revenue-infrastructure marketplace: the list-engine OS that cleans, scores, and routes contact lists to a 10/10 standard."
+  }
+}

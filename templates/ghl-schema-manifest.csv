@@ -1,0 +1,22 @@
+type,key_or_prefix,note
+custom_field,sys_record_id,ledger id mirror
+custom_field,mapped_offer,offer-map result
+custom_field,fit_score,numeric
+custom_field,intent_score,numeric
+custom_field,engagement_score,numeric (Math-Operation mirror lives here if ledger is a GHL custom object)
+custom_field,routing_score,numeric
+custom_field,route_state,state machine
+custom_field,channel_lock,boolean
+custom_field,email_status,valid/risky/invalid
+custom_field,email_legacy,preserved on merge
+custom_field,phone_e164,normalized
+custom_field,last_engagement_date,drives decay mirror
+custom_field,next_reenrich_at,timestamp
+tag_prefix,SRC-,acquisition source
+tag_prefix,LANE-,trust lane
+tag_prefix,OFR-,mapped offer
+tag_prefix,FIT-,fit tier
+tag_prefix,SIG-,detected signal
+tag_prefix,VAL-,validation result
+tag_prefix,STATE-,lifecycle state
+tag_prefix,OUT-,active outbound channel
